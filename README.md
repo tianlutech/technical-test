@@ -18,7 +18,7 @@ Build a simple fullstack **Next.js** app (frontend + backend) to manage a person
 
 REFERITY VERSION:
  - Use SQL as a database
- - Pagese must be SSR 
+ - Page must be SSR 
 
 ---
 
