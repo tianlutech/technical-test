@@ -16,6 +16,10 @@ Build a simple fullstack **Next.js** app (frontend + backend) to manage a person
 - ✅ View, edit, delete, and reorder product list (inline editing)
 - ✅ Each email sees only their own items
 
+REFERITY VERSION:
+ - Use SQL as a database
+ - Pagese must be SSR 
+
 ---
 
 ## ⚙️ Technical Requirements
